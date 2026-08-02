@@ -1,7 +1,15 @@
 import express from "express"
+import cors from "cors"
 
 const app = express();
 const PORT = 3000
+
+// Allow requests from frontend URL
+app.use(cors({
+    origin: "https://ojunra-frontend.vercel.app"
+}))
+
+app.use(express.json())
 
 app.get("/", (req, res) => {
     res.send("Hello CodeCamp")
