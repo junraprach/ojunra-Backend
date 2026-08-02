@@ -1,0 +1,21 @@
+node_modules
+
+/src/generated/prisma
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# IDE and editor directories
+.agents/
+.claude/
+.windsurf/
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
